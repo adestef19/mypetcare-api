@@ -1,0 +1,35 @@
+{
+  "name": "mypetcare",
+  "version": "1.0.0",
+  "description": "Pet care management mobile app built with Flutter, equipped with health &amp; weight tracking, medication &amp; bath reminders, nearby vet GPS maps, activity gallery, and a care calendar.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adestef19/mypetcare-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/adestef19/mypetcare-api/issues"
+  },
+  "homepage": "https://github.com/adestef19/mypetcare-api#readme",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.5.0",
+    "mysql2": "^3.27.0"
+  }
+}
